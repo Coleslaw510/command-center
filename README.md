@@ -1,5 +1,7 @@
 # Command Center
 
+**Live:** https://coleslaw510.github.io/command-center/
+
 A personal command center: one screen for the day's tasks, calendar, email triage and follow-ups, with drag and drop as the main gesture.
 
 This repository publishes the working mockup as a static page. Everything — app, styles, typefaces — is inlined into a single `index.html`, so the page runs with no server, no build step and no account. The **download** button in the top bar saves that same file for offline use.
