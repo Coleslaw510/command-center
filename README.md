@@ -12,11 +12,12 @@ This repository publishes the working mockup as a static page. Everything — ap
 - **Board** — drag cards between Inbox, Now, Next, Waiting and Someday. Counts and the right rail follow.
 - **Sidebar** — drag a message onto a project to file it, or onto a person to hand it off.
 - **⌘K** — capture in plain language: `Call Elena tomorrow 2pm #northwind !high`.
-- **Reset demo** — puts the seeded workday back.
+- **.msg / .eml** — drag a saved Outlook message onto the page and it lands in Inbox, parsed in the browser. The paperclip in the top bar picks one from disk when dragging is unreliable.
+- **Demo data** — the top-bar menu can clear every sample item and leave an empty desk, or put the 34 seeded items back.
 
 ## Status
 
-A mockup, not a product. The 34 items are seeded demo data; nothing is connected to real mail or calendar. Edits are saved in the browser's local storage, per browser profile, and never leave the machine.
+A mockup, not a product. The 34 items are seeded demo data and can be cleared in one click; nothing is connected to real mail or calendar. Edits are saved in the browser's local storage, per browser profile, and never leave the machine.
 
 ## Design
 
